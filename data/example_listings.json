@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-18",
+  "listings": [
+    {
+      "title": "iPhone 13 128 gb",
+      "price": 75000,
+      "city": "Алматы",
+      "condition": "used",
+      "url": "https://www.olx.kz/d/obyavlenie/iphone-13-128-gb-IDrhsQS.html",
+      "image": "https://frankfurt.apollo.olxcdn.com/v1/files/diqtydh5g9a21-KZ/image;s=640x480"
+    },
+    {
+      "title": "iPhone 13/128 ГБ",
+      "price": 100000,
+      "city": "Алматы",
+      "condition": "used",
+      "url": "https://www.olx.kz/d/obyavlenie/iphone-13-128-gb-IDr8v7f.html",
+      "image": "https://frankfurt.apollo.olxcdn.com/v1/files/lkr1w0ns9uv53-KZ/image;s=640x480"
+    },
+    {
+      "title": "Iphone 13 pro 128 гб",
+      "price": 135000,
+      "city": "Алматы",
+      "condition": "used",
+      "url": "https://www.olx.kz/d/obyavlenie/iphone-13-pro-128-gb-IDrgm59.html",
+      "image": "https://frankfurt.apollo.olxcdn.com/v1/files/yl7tda9dfxmp-KZ/image;s=640x480"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OLX іздеу</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/chat.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-content">
+      <div class="identity">
+        <strong>OLX іздеу</strong>
+        <span>Телефондар</span>
+      </div>
+      <button id="new-chat" type="button" class="plain" disabled>Жаңа іздеу</button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="welcome" id="welcome" aria-labelledby="welcome-title">
+      <h1 id="welcome-title">Қандай телефон іздейсіз?</h1>
+      <p>Моделін, қалаңызды және бюджетіңізді жазыңыз. Қалауыңызды келесі хабарламада нақтылай аласыз.</p>
+      <div class="starters">
+        <button type="button" class="starter" data-prompt="Алматыдан 180 мыңға дейін iPhone 13 керек">Алматыдан 180 мыңға дейін iPhone 13 керек</button>
+        <button type="button" class="starter" data-prompt="Астанада жаңа Samsung Galaxy A55 іздеймін">Астанада жаңа Samsung Galaxy A55 іздеймін</button>
+      </div>
+      <button id="show-example" class="example-button" type="button">Нәтиже үлгісін көру</button>
+    </section>
+
+    <ol class="conversation" id="conversation" aria-live="polite" aria-label="Чат"></ol>
+  </main>
+
+  <div class="composer">
+    <form id="chat-form" class="compose-form">
+      <label class="visually-hidden" for="message">Қандай телефон іздейсіз?</label>
+      <textarea id="message" name="message" rows="1" maxlength="500" placeholder="Телефонды сипаттаңыз…" required></textarea>
+      <button id="send" type="submit" class="primary">Іздеу</button>
+    </form>
+  </div>
+</body>
+</html>
